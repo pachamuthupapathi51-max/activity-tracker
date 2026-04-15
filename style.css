@@ -1,0 +1,225 @@
+/* Background Animation */
+
+body {
+
+  font-family: 'Segoe UI', sans-serif;
+
+  background: linear-gradient(-45deg, #667eea, #764ba2, #6dd5ed, #2193b0);
+
+  background-size: 400% 400%;
+
+  animation: gradientBG 10s ease infinite;
+
+  display: flex;
+
+  justify-content: center;
+
+  margin-top: 50px;
+
+}
+
+/* Animation */
+
+@keyframes gradientBG {
+
+  0% { background-position: 0% }
+
+  50% { background-position: 100% }
+
+  100% { background-position: 0% }
+
+}
+
+/* Container */
+
+.container {
+
+  backdrop-filter: blur(15px);
+
+  background: rgba(255, 255, 255, 0.1);
+
+  padding: 25px;
+
+  border-radius: 20px;
+
+  width: 360px;
+
+  color: white;
+
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+
+}
+
+h1 {
+
+  text-align: center;
+
+}
+
+/* Input */
+
+.input-box {
+
+  display: flex;
+
+  gap: 10px;
+
+  margin-bottom: 15px;
+
+}
+
+input {
+
+  flex: 1;
+
+  padding: 10px;
+
+  border-radius: 10px;
+
+  border: none;
+
+  outline: none;
+
+}
+
+/* Buttons */
+
+button {
+
+  padding: 10px;
+
+  border-radius: 10px;
+
+  border: none;
+
+  background: #00f2fe;
+
+  color: black;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+
+}
+
+button:hover {
+
+  transform: scale(1.1);
+
+  background: #4facfe;
+
+}
+
+/* Progress */
+
+.progress-section {
+
+  text-align: center;
+
+}
+
+.progress-bar {
+
+  width: 100%;
+
+  height: 12px;
+
+  background: rgba(255,255,255,0.2);
+
+  border-radius: 10px;
+
+  overflow: hidden;
+
+}
+
+#progressFill {
+
+  height: 100%;
+
+  width: 0%;
+
+  background: linear-gradient(to right, #00f2fe, #4facfe);
+
+  transition: 0.4s;
+
+}
+
+/* List */
+
+ul {
+
+  list-style: none;
+
+  padding: 0;
+
+}
+
+li {
+
+  background: rgba(255,255,255,0.15);
+
+  margin: 10px 0;
+
+  padding: 10px;
+
+  border-radius: 12px;
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+}
+
+/* Hover */
+
+li:hover {
+
+  transform: translateY(-3px);
+
+  background: rgba(255,255,255,0.25);
+
+}
+
+/* Completed */
+
+.completed {
+
+  text-decoration: line-through;
+
+  opacity: 0.6;
+
+}
+
+/* Buttons inside list */
+
+.actions button {
+
+  margin-left: 5px;
+
+  background: white;
+
+  color: black;
+
+}
+
+.actions button:hover {
+
+  background: #ff6b6b;
+
+  color: white;
+
+}
+
+/* Empty */
+
+#emptyMessage {
+
+  text-align: center;
+
+  opacity: 0.7;
+
+  display: none;
+
+}
